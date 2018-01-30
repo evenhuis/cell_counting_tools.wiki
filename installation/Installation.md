@@ -10,5 +10,9 @@ The script can also be downloaded from
 
 #### 3. Install the macro
 
+* 3.1 Click on `Plugins > Macros > Install...`
+[[/installation/media/install_1.png|Installing the plugin]]
+
+
 
 
