@@ -19,5 +19,5 @@ Processes multiple fields of views from an `.nd2` file using the parameters set 
 
 1. [[Installation]]
 
-2. [[Parameters]]
+2. [[Parameterst]]
 
