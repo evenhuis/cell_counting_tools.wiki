@@ -6,5 +6,5 @@ This script processes sets of images taken on an automated Nikon microscope to
 
 ## FAQ
 
-[Install the script](./installation/Installation.md)
+1. [[Installation]]
 
