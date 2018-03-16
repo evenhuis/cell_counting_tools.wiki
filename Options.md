@@ -18,4 +18,4 @@ This is the most important parameter.  This determines how dark a pixel must be 
 
 The value in the box is the number of Full-Width-Half-Maximum's below the background peak.
 
-![Definition of threshold](/Parameters/media/threshold.png)
+[[/Parameters/media/threshold.png|Definition of threshold]]
