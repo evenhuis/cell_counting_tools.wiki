@@ -13,9 +13,9 @@ The channel of the image to use. A color image has three channels Red, Green, Bl
 
 For fluorescent images the channels will depend on your setup. 
 
-** 4.  Threshold **
+**4.  Threshold**
 This is the most important parameter.  This determines how dark a pixel must be count as a cell.  The threshold value is determined by the background peak in the intensity.
 
 The value in the box is the number of Full-Width-Half-Maximum's below the background peak.
 
-[[Parameters/media/threshold.png|Definition of threshold]]
+[Definition of threshold](Parameters/media/threshold.png)
