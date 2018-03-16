@@ -4,11 +4,11 @@ When `calibrate_cell_counts` is run you will see a dialogue box with the options
 
 Explanation of of options:
 
-### 1. Series : The image to view in the file (typically 16 or 25 images in a single nd2 file)
+**1. Series** : The image to view in the file (typically 16 or 25 images in a single nd2 file)
 
-### 2. Number of cells : after running the script the number of cells is found is here
+**2. Number of cells** : after running the script the number of cells is found is here
 
-### 3. Process channel 
+**3. Process channel** 
 The channel of the image to use. A color image has three channels Red, Green, Blue.  For photosynthetic organisms the blue channel (3) is usually the best as chlorophyll absorbs strongly and the sensor noise is lower.
 
 For fluorescent images the channels will depend on your setup. 
