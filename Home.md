@@ -17,7 +17,7 @@ Processes multiple fields of views from an `.nd2` file using the parameters set 
 * _FILENAME_\_cell\_counts.txt : 
 * _FILENAME_\_cell\_sizes.txt
 
-## process_directory:
+### process_directory:
 This run a cell for for every `.nd2` file in the directory.  If the output (`*.cell_counts.txt`) already exists then the file is skipped.  This allows the script to pickup where it left if interrupted.  
 
 If you need to redo the counts (eg. settings have been altered)  remove the the output files and run the script again.
