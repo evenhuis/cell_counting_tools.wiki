@@ -20,3 +20,9 @@ The value in the box is the number of Full-Width-Half-Maximum's below the backgr
 
 [[/parameters/media/threshold.png|Definition of threshold]]
 
+**5. Watershed**
+This option runs the watershed binary operatoration which can help separate cells that are touching.  It is will behave poorly on large aggregates of cells.
+
+[[/parameters/media/watershed.png|Watershed]]
+
+
